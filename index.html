@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hukuk Mevzuat Rehberi | 13 Temel Kanun</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">MEVZUAT</span>
+      <h1>Temel Kanunlar Rehberi</h1>
+    </div>
+    <div class="controls">
+      <button id="fontMinus" title="Yazıyı Küçült">A-</button>
+      <button id="fontPlus" title="Yazıyı Büyüt">A+</button>
+      <button id="themeToggle" title="Tema Değiştir">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="law-grid" id="lawGrid"></section>
+
+    <section class="reader-panel" id="readerPanel">
+      <div class="reader-header">
+        <div>
+          <span class="law-code" id="activeLawCode">Kanun Seçilmedi</span>
+          <h2 id="activeLawTitle">İncelemek istediğiniz kanuna yukarıdan tıklayın</h2>
+        </div>
+        <span class="article-count" id="articleCount"></span>
+      </div>
+
+      <div class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Madde numarası (örn: 152) veya kavram ara (örn: ayırt etme gücü)..."
+          disabled
+        />
+        <button id="clearSearch" hidden>Temizle</button>
+      </div>
+
+      <div class="articles-list" id="articlesList">
+        <div class="empty-state">
+          Yukarıdaki 13 kanundan birini seçtiğinizde tüm maddeleri anında burada listelenir.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
