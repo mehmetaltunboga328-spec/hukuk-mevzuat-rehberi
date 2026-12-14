@@ -1,0 +1,17 @@
+[
+  {
+    "madde": "1",
+    "baslik": "Devletin şekli",
+    "metin": "Türkiye Devleti bir Cumhuriyettir."
+  },
+  {
+    "madde": "2",
+    "baslik": "Cumhuriyetin nitelikleri",
+    "metin": "Türkiye Cumhuriyeti, toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, lâik ve sosyal bir hukuk Devletidir."
+  },
+  {
+    "madde": "3",
+    "baslik": "Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti",
+    "metin": "Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türkçedir.\nBayrağı, şekli kanununda belirtilen, beyaz ay yıldızlı al bayraktır.\nMillî marşı \"İstiklal Marşı\"dır.\nBaşkenti Ankara'dır."
+  }
+]
